@@ -1,0 +1,3 @@
+Monthly Report
+
+The automation project successfully reads text files, processes CSV data, renames files, moves them into the organized folder, and generates a log file.
